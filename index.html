@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN" data-mode="encrypted">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-uh2oxwiR7sEo+HFpKxB2pZanJmehDAjT5gQdXT7rAU0='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>科研汇报 · 内部阅读</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="#">R<span>Research Notes</span></a><span class="header-note">科研记录 / 内部阅读</span></header>
+  <main>
+    <section id="gate" class="gate">
+      <div class="intro"><div class="eyebrow">PRIVATE RESEARCH BRIEFING</div><h1>让研究有迹可循，<br><em>让分享有所边界。</em></h1><p>为受邀阅读者整理的科研记录。<br>输入独立渠道获得的阅读密码，打开本次汇报。</p><div class="intro-foot"><span class="status-dot"></span>报告正文已加密 · 无需安装应用</div></div>
+      <div class="unlock-card"><div class="lock-symbol" aria-hidden="true">↳</div><h2>科研汇报 · 内部阅读</h2><p class="muted">阅读密码用于在你的设备上解密报告。</p><form id="unlock-form"><label for="password">阅读密码</label><div class="password-field"><input id="password" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required aria-describedby="expiry-note"><button id="show-password" type="button" aria-label="显示密码" aria-pressed="false">显示</button></div><button class="primary" id="unlock-button" type="submit">解锁本次汇报 <span aria-hidden="true">→</span></button></form><p id="message" role="status" aria-live="polite"></p><p id="expiry-note" class="security-note">静态加密版 · 无自动到期<br>内部科研资料，请勿转发链接与密码。</p></div>
+    </section>
+    <section id="library" class="library" hidden><div class="library-heading"><div><div class="eyebrow">RESEARCH COLLECTION</div><h1 id="collection-title"></h1><p id="collection-meta" class="muted"></p></div><button id="lock-button" class="secondary">重新锁定</button></div><div class="collection-label"><span>本次汇报</span><span id="report-count"></span></div><div id="report-cards" class="report-cards"></div><p id="collection-watermark" class="collection-watermark"></p></section>
+    <section id="reader" class="reader" hidden aria-label="报告阅读器"><div class="reader-toolbar"><button id="close-reader" class="secondary">← 返回目录</button><span id="reader-title"></span><button id="reader-lock" class="secondary">锁定</button></div><iframe id="report-frame" title="报告正文" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer"></iframe></section>
+  </main>
+  <footer class="site-footer"><span>Research HTML Studio</span><span>内部科研资料 · 请勿外传</span></footer>
+  <noscript>阅读此加密汇报需要启用 JavaScript 和支持 Web Crypto 的浏览器。</noscript>
+</body>
+</html>
